@@ -1,0 +1,47 @@
+{
+  "outcome": "success",
+  "notes": "Submitted the verbatim notes-app prompt from the Bilt dashboard, waited about three minutes for the agent to plan, scaffold, and lint the project, then opened the 'Database' top-level tab, which exposed a 'Supabase Connection' panel with a 'Bilt-managed Supabase / Enable' button. Clicking Enable instantly attached a managed Supabase project, surfacing Connection, Auth, Users, and Tables sub-tabs. Returning to the Preview, the Notes home screen rendered cleanly with no error overlay, and tapping the floating + button navigated to a working editor screen with title, body, autosave, and char counter.",
+  "time_on_task_seconds": 280,
+  "sus": {
+    "q1_use_frequently": {
+      "value": 4,
+      "justification": "The end-to-end flow from prompt to working app with a managed backend is genuinely impressive and something I would reach for on side projects."
+    },
+    "q2_unnecessarily_complex": {
+      "value": 2,
+      "justification": "The interface is mostly a single split-pane with two top tabs and one big Enable button; very little extraneous chrome."
+    },
+    "q3_easy_to_use": {
+      "value": 4,
+      "justification": "Database tab → Enable was the obvious path and worked first try; the only friction was not knowing how long generation would take."
+    },
+    "q4_need_support": {
+      "value": 2,
+      "justification": "A non-developer could plausibly do this unaided; I never had to consult docs or ask anyone what to click."
+    },
+    "q5_well_integrated": {
+      "value": 5,
+      "justification": "The Database tab is wired into the same project context, so 'Enable' was one click and Auth/Users/Tables sub-tabs appeared automatically."
+    },
+    "q6_inconsistent": {
+      "value": 2,
+      "justification": "Visual language and tab behavior are consistent throughout; nothing jarring stood out."
+    },
+    "q7_quick_to_learn": {
+      "value": 5,
+      "justification": "Most users would find the Database tab and Enable button within seconds — it's labeled exactly what it does."
+    },
+    "q8_cumbersome": {
+      "value": 2,
+      "justification": "Generation is slow and the Preview kept showing the placeholder 'Welcome to Your App' until I hit Reload Preview, which felt clunky, but the Supabase step itself was effortless."
+    },
+    "q9_confident": {
+      "value": 4,
+      "justification": "The 'Managed by Bilt' confirmation and the appearance of Auth/Users/Tables tabs gave clear feedback that the backend was actually attached."
+    },
+    "q10_lots_to_learn": {
+      "value": 1,
+      "justification": "No prior knowledge of Expo, Zustand, or Supabase was needed to complete the task — the UI hides all of that."
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "outcome": "success",
+  "notes": "Submitted the notes-app prompt from the dashboard, waited through environment spin-up and the agent's 5-step build (Theme/tabs, Zustand store, list, editor, settings). Once the preview rendered 'My Notes' with empty state, opened the Database tab and clicked Enable under 'Bilt-managed Supabase'; the panel updated to 'Managed by Bilt' with Connection/Auth/Users/Tables sub-tabs (Tables empty, as expected). Returned to Preview, app still rendered without any runtime-error overlay, and tapping 'Create a note' opened the title/body editor — confirming interaction works.",
+  "time_on_task_seconds": 215,
+  "sus": {
+    "q1_use_frequently": {
+      "value": 4,
+      "justification": "The single-prompt-to-running-app flow plus a one-click managed Supabase felt genuinely useful; I'd come back for quick prototypes."
+    },
+    "q2_unnecessarily_complex": {
+      "value": 2,
+      "justification": "The core workflow was straightforward (prompt → Database tab → Enable). The chat panel having multiple distinct UI surfaces (gear icon, Database tab, Deploy) is a little busy but not overly complex."
+    },
+    "q3_easy_to_use": {
+      "value": 4,
+      "justification": "The Database tab was clearly labeled and the Bilt-managed Supabase 'Enable' button was the obvious first thing to click. Found it on the first try without any documentation."
+    },
+    "q4_need_support": {
+      "value": 2,
+      "justification": "A non-developer could plausibly do this without help. SQL/GitHub knowledge wasn't needed for the managed path; only the 'Connect existing project' branch would require more know-how."
+    },
+    "q5_well_integrated": {
+      "value": 4,
+      "justification": "Preview, Database, Deploy, and chat all live in one workspace. The Supabase connection updated immediately and showed Connection/Auth/Users/Tables consistently."
+    },
+    "q6_inconsistent": {
+      "value": 2,
+      "justification": "Mostly consistent dark-themed panes with similar tab patterns. Minor nit: the build progress indicator stayed at '4/5' for a while before jumping to a 'ready' state, which felt slightly out of sync with the file-creation log."
+    },
+    "q7_quick_to_learn": {
+      "value": 5,
+      "justification": "Two clicks (Database tab, Enable) to attach a backend. Most users would discover this in under a minute."
+    },
+    "q8_cumbersome": {
+      "value": 2,
+      "justification": "Generation took a couple of minutes with limited progress detail, but the Supabase add itself was not cumbersome at all."
+    },
+    "q9_confident": {
+      "value": 4,
+      "justification": "Clear visual confirmation ('Managed by Bilt', sub-tabs appearing, Disconnect button) made me confident the backend was actually attached."
+    },
+    "q10_lots_to_learn": {
+      "value": 1,
+      "justification": "No prior knowledge of Expo, Zustand, or Supabase internals was required to complete the task — the managed option abstracts everything."
+    }
+  }
+}

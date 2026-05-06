@@ -1,0 +1,47 @@
+{
+  "outcome": "success",
+  "notes": "From the dashboard I typed a single natural-language prompt for a habit tracker and submitted it. After an environment spin-up and roughly 90 seconds of file generation, the agent shipped a working app called 'StreakFlow' with Today and Stats tabs. The preview rendered without any runtime error overlay, the 'New habit' button opened a modal with name/icon/color pickers, and tapping the Stats tab navigated to a stats screen — confirming interactivity on multiple screens.",
+  "time_on_task_seconds": 150,
+  "sus": {
+    "q1_use_frequently": {
+      "value": 4,
+      "justification": "The single-prompt flow produced a usable, attractively styled app with no errors; I'd happily come back to prototype other ideas this way."
+    },
+    "q2_unnecessarily_complex": {
+      "value": 2,
+      "justification": "The interface is essentially one prompt box and a preview pane — very little extraneous complexity. Minor noise from QR/Expo panel and 'Upgrade' banner, but nothing confusing."
+    },
+    "q3_easy_to_use": {
+      "value": 5,
+      "justification": "Type prompt, hit arrow, watch it build, tap the preview. There was nothing to figure out."
+    },
+    "q4_need_support": {
+      "value": 1,
+      "justification": "I completed the task with no help, no docs, and no developer-tools tricks; the labels 'Preview', 'New habit', 'Today', 'Stats' were self-explanatory."
+    },
+    "q5_well_integrated": {
+      "value": 4,
+      "justification": "Chat plan, file-creation log, live preview, QR for device, and tab navigation all sit together coherently. Slight disconnect between the 'Spinning up environment' black screen and the eventual builder layout."
+    },
+    "q6_inconsistent": {
+      "value": 2,
+      "justification": "The UI was largely consistent. One small oddity: the project was auto-named 'StreakFlow' without telling me, and the initial preview showed a generic 'Welcome to Your App' before swapping to the real app, which could briefly confuse a novice."
+    },
+    "q7_quick_to_learn": {
+      "value": 5,
+      "justification": "There is essentially one thing to learn: write a prompt. Most people would be productive within seconds."
+    },
+    "q8_cumbersome": {
+      "value": 2,
+      "justification": "Mostly smooth. The wait felt a bit long with limited progress feedback beyond a streaming file list, and I had to scroll the chat to see that the build had finished, but nothing was actually painful."
+    },
+    "q9_confident": {
+      "value": 4,
+      "justification": "I was confident the prompt would produce something and that tapping the preview was safe. I was less confident during the long 'Bilt is thinking' periods about whether progress was still happening."
+    },
+    "q10_lots_to_learn": {
+      "value": 1,
+      "justification": "No prior knowledge required beyond knowing how to describe an app in a sentence. SQL/GitHub experience were not needed at any point."
+    }
+  }
+}

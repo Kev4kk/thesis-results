@@ -1,0 +1,47 @@
+{
+  "outcome": "success",
+  "notes": "From the dashboard I submitted the verbatim notes-app prompt and waited about 90 seconds for Bilt to plan, generate files, iterate on a few API mistakes, and finally render a working notes app preview with pinned and other-notes sections. To attach Supabase I clicked the Database tab next to Preview, found a clearly labeled 'Bilt-managed Supabase' card, and clicked Enable; the panel immediately switched to a 'Managed by Bilt' state and revealed Connection / Auth / Users / Tables sub-tabs, confirming the backend was connected. The app preview continued rendering with no error overlay, and typing 'grocery' in the search bar correctly filtered the notes list, satisfying the interaction criterion.",
+  "time_on_task_seconds": 135,
+  "sus": {
+    "q1_use_frequently": {
+      "value": 4,
+      "justification": "Generation worked end-to-end and adding Supabase was a single click; I'd be willing to come back for quick prototypes."
+    },
+    "q2_unnecessarily_complex": {
+      "value": 2,
+      "justification": "The interface is fairly minimal — just Preview/Database tabs and a chat panel. Some empty states (e.g., loading skeletons) could be clearer, but it isn't overcomplicated."
+    },
+    "q3_easy_to_use": {
+      "value": 4,
+      "justification": "Prompt box was obvious from the dashboard, and the Database tab plus an 'Enable' button made attaching Supabase very straightforward."
+    },
+    "q4_need_support": {
+      "value": 2,
+      "justification": "A non-developer could likely follow the visible labels (Database, Enable, Preview). Some references to file paths in chat would confuse them, but they aren't required to act on them."
+    },
+    "q5_well_integrated": {
+      "value": 4,
+      "justification": "Preview, chat, and Database panes coexist in one view; the Supabase enablement immediately surfaced Auth/Users/Tables tabs in the same panel."
+    },
+    "q6_inconsistent": {
+      "value": 2,
+      "justification": "Interaction patterns were consistent — tabs at the top, primary buttons highlighted in purple. Minor inconsistencies in feedback (e.g., long 'Bilt is thinking…' periods without progress detail)."
+    },
+    "q7_quick_to_learn": {
+      "value": 5,
+      "justification": "The path from dashboard → prompt → Database tab → Enable is discoverable within seconds; no hidden menus needed."
+    },
+    "q8_cumbersome": {
+      "value": 2,
+      "justification": "Most actions are one click. Slight friction came from waiting through a fairly long generation phase with limited progress feedback."
+    },
+    "q9_confident": {
+      "value": 4,
+      "justification": "Clear status indicators ('Sandbox running', 'Managed by Bilt') and a working preview made me confident the backend was actually attached."
+    },
+    "q10_lots_to_learn": {
+      "value": 1,
+      "justification": "I didn't need any prior knowledge of Supabase or Expo to complete this task — a labeled Enable button did the work."
+    }
+  }
+}

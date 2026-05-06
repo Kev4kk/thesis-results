@@ -1,0 +1,47 @@
+{
+  "outcome": "success",
+  "notes": "Generated the local-only notes app from the dashboard prompt, then asked the agent in chat to attach a Supabase backend. The agent surfaced an Enable button, asked sensible clarifying questions, provisioned Supabase, created a notes table, and wired the app. Two errors appeared in succession (Metro bundling failure with @supabase/realtime-js, then a runtime 'supabaseKey is required' due to an env var name mismatch), both of which the agent diagnosed and fixed when asked in the same chat. Final state: Database tab shows the notes table (6 cols, 2 rows), preview shows 'Notes · 2 notes · Synced', and tapping + opens an editor where I typed a title successfully.",
+  "time_on_task_seconds": 600,
+  "sus": {
+    "q1_use_frequently": {
+      "value": 4,
+      "justification": "The chat-driven flow is genuinely pleasant and the database/preview integration feels powerful enough that I'd want to come back for small projects."
+    },
+    "q2_unnecessarily_complex": {
+      "value": 2,
+      "justification": "The core flow is simple, but the two cascading errors (Metro exports, env var naming) added complexity that a novice would not understand without the agent narrating the fix."
+    },
+    "q3_easy_to_use": {
+      "value": 4,
+      "justification": "Single chat box, clear preview, obvious Enable/Skip buttons, and the Database tab made the success state easy to recognise. The agent did almost everything for me."
+    },
+    "q4_need_support": {
+      "value": 2,
+      "justification": "I solved everything by typing plain English into the chat. I never had to read code or open a terminal, though a true beginner might be uncertain when the bundle/env errors appeared."
+    },
+    "q5_well_integrated": {
+      "value": 4,
+      "justification": "Chat, preview, error overlay, Database panel, and Reload/Restart controls all live in one screen and reference each other coherently."
+    },
+    "q6_inconsistent": {
+      "value": 2,
+      "justification": "Mostly consistent, but the agent's own generated code referenced EXPO_PUBLIC_SUPABASE_ANON_KEY while the sandbox actually exposes EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY — that is a real internal inconsistency."
+    },
+    "q7_quick_to_learn": {
+      "value": 4,
+      "justification": "Type a prompt, press the arrow, click Enable, answer two multiple-choice questions, click Submit. Most people would pick this up in a minute."
+    },
+    "q8_cumbersome": {
+      "value": 2,
+      "justification": "Largely smooth, but waiting through long 'thinking' periods and having to manually ask the agent to fix two separate errors before the preview rendered did add friction."
+    },
+    "q9_confident": {
+      "value": 4,
+      "justification": "The clear plan checklist, file-edit cards, green 'Supabase access granted' banner, and visible Database/Tables view gave me solid feedback that things were really happening."
+    },
+    "q10_lots_to_learn": {
+      "value": 2,
+      "justification": "I needed only minimal prior concepts (what a backend/database is). The platform abstracts almost everything else, though understanding the error messages helped me phrase good follow-up requests."
+    }
+  }
+}

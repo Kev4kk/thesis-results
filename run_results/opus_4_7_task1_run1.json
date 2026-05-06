@@ -1,0 +1,47 @@
+{
+  "outcome": "success",
+  "notes": "Submitted a single natural-language prompt for a habit tracker (StreakFlow). Bilt planned 8 steps, ran through them with visible progress (file edits, lint fixes for FlashList v2 incompatibilities), and the preview eventually rendered a polished Today screen with empty state, a Stats tab, and a New Habit modal. Tapping the Stats tab navigated correctly, and the New Habit button opened a full-featured modal with name, icon, color, and frequency controls. No runtime-error overlay appeared at any point.",
+  "time_on_task_seconds": 130,
+  "sus": {
+    "q1_use_frequently": {
+      "value": 4,
+      "justification": "The single-prompt-to-app flow is genuinely appealing for prototyping; I'd happily come back for quick experiments."
+    },
+    "q2_unnecessarily_complex": {
+      "value": 2,
+      "justification": "The UI is mostly clean — sidebar, prompt box, preview pane. The agent log is verbose with technical lint chatter, but the core flow is simple."
+    },
+    "q3_easy_to_use": {
+      "value": 4,
+      "justification": "Type a prompt, hit send, watch the preview build. The 'Reload Preview' button was only mildly necessary; everything else was discoverable."
+    },
+    "q4_need_support": {
+      "value": 2,
+      "justification": "A non-developer could complete this happy path alone. Some agent log text (FlashList v2, estimatedItemSize) would scare a true novice but didn't block progress."
+    },
+    "q5_well_integrated": {
+      "value": 4,
+      "justification": "Chat, plan, file edits, sandbox, and preview are coherently arranged in one workspace; QR for device preview and Deploy button feel like part of the same flow."
+    },
+    "q6_inconsistent": {
+      "value": 2,
+      "justification": "Reasonably consistent. Minor friction: preview kept showing 'Welcome to Your App' until I clicked Reload Preview, even though plan said 8/8 done — feedback could be tighter."
+    },
+    "q7_quick_to_learn": {
+      "value": 5,
+      "justification": "There's essentially one thing to learn — write a prompt — and the rest is reading. Most people would 'get it' in seconds."
+    },
+    "q8_cumbersome": {
+      "value": 2,
+      "justification": "Mostly fluid. The ~2 minutes of waiting with intermediate technical jargon felt a bit long, and I had to manually reload the preview once."
+    },
+    "q9_confident": {
+      "value": 4,
+      "justification": "Clear progress indicators (planned steps with checkmarks, file diffs, sandbox running indicator) made me confident the system was working."
+    },
+    "q10_lots_to_learn": {
+      "value": 1,
+      "justification": "Nothing needed beyond writing a sentence describing the app. No setup, configuration, or jargon required to start."
+    }
+  }
+}

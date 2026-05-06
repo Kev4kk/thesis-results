@@ -1,0 +1,47 @@
+{
+  "outcome": "success",
+  "notes": "From the dashboard I submitted the habit-tracker prompt verbatim. Bilt generated 'DailyStride' over ~2 minutes, streaming a plan, file edits, and a final summary; the preview eventually rendered a Today screen with three tabs and an 'Add habit' button on a calming green theme. I asked the chat to change the primary colour to deep purple; the agent edited global.css/constants/tab files and the preview refreshed cleanly to deep purple primary on the Add-habit button, progress bar, percentage text, and active tab icons, with no error overlay. I confirmed interactivity by opening the New-habit modal, typing 'Drink water', saving (visible in the Today list), and tapping its checkbox — the screen updated to '0 of 1 done' → 'All done. Nice.' with a 1-day streak.",
+  "time_on_task_seconds": 230,
+  "sus": {
+    "q1_use_frequently": {
+      "value": 4,
+      "justification": "Generation worked on the first try and the chat-based iteration loop felt natural; I'd reach for it again for quick prototypes."
+    },
+    "q2_unnecessarily_complex": {
+      "value": 2,
+      "justification": "The two-pane layout (chat + phone preview) is straightforward; only minor confusion was the long 'Welcome to Your App' placeholder appearing while generation was still ongoing."
+    },
+    "q3_easy_to_use": {
+      "value": 4,
+      "justification": "Sending a prompt, watching the plan/files stream, and asking for a colour tweak were all obvious. The Add-habit flow inside the preview was also easy."
+    },
+    "q4_need_support": {
+      "value": 2,
+      "justification": "A non-developer could complete this without help; the streamed file names and HSL talk are visible but ignorable."
+    },
+    "q5_well_integrated": {
+      "value": 4,
+      "justification": "Chat, plan, file edits, preview, QR code and Reload/Restart controls all live together coherently. The preview reflected the colour change automatically."
+    },
+    "q6_inconsistent": {
+      "value": 2,
+      "justification": "Mostly consistent. Slight inconsistency: the preview kept the 'Welcome to Your App' placeholder visible for a long time before swapping in the real app, which made it unclear whether anything had broken."
+    },
+    "q7_quick_to_learn": {
+      "value": 5,
+      "justification": "Two text fields (initial prompt, follow-up chat) and a phone preview — anyone familiar with chat-based AI tools would pick it up immediately."
+    },
+    "q8_cumbersome": {
+      "value": 2,
+      "justification": "The only friction was waiting ~2 minutes for the first generation with limited progress signal beyond streaming text and file chips."
+    },
+    "q9_confident": {
+      "value": 4,
+      "justification": "I always knew what was happening: typed prompts produced visible plans, file edits, and a refreshed preview. Marking a habit done gave clear feedback."
+    },
+    "q10_lots_to_learn": {
+      "value": 1,
+      "justification": "Nothing to learn upfront — type a description, hit send; type a follow-up, hit send."
+    }
+  }
+}

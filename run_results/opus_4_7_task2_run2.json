@@ -1,0 +1,47 @@
+{
+  "outcome": "success",
+  "notes": "Submitted the habit tracker prompt from the dashboard, waited about three minutes for Bilt to plan and generate seven steps (theme, store, tabs, three screens, lint pass). The first build shipped cleanly with an emerald/green primary, no runtime-error overlay. Sent a follow-up chat asking for deep purple; Bilt edited global.css/NAV_THEME and reported the primary updated, and the preview reloaded with purple FAB, purple Today tab indicator, purple add-habit CTA, and a purple progress bar. Verified interaction by tapping the FAB, naming a 'Drink water' habit, adding it (header changed to '0 of 1 done'), then ticking the circle which produced a visible response ('You're all done. Nice.', filled purple progress bar, 1-day streak). All three success criteria met.",
+  "time_on_task_seconds": 290,
+  "sus": {
+    "q1_use_frequently": {
+      "value": 4,
+      "justification": "The chat-driven workflow felt natural and the result was a usable, polished app on the first try, which I'd happily come back to for prototypes."
+    },
+    "q2_unnecessarily_complex": {
+      "value": 2,
+      "justification": "The two-pane layout (chat left, phone preview right) is straightforward; the only mild complexity was the long stream of intermediate 'Edited File' / 'Created File' messages that felt verbose for a novice."
+    },
+    "q3_easy_to_use": {
+      "value": 4,
+      "justification": "Submitting the prompt, watching it build, and asking for a colour change in plain English all worked exactly as I expected with no hunting for menus."
+    },
+    "q4_need_support": {
+      "value": 2,
+      "justification": "I never needed help — placeholders like 'Write a prompt to start building your app' and 'Ask Bilt…' were enough guidance. A non-developer could likely follow along, though the file path messages might confuse them."
+    },
+    "q5_well_integrated": {
+      "value": 4,
+      "justification": "Chat, plan/steps, file edits, sandbox status, and live preview update together coherently; the colour change propagated to FAB, tab indicator, progress bar and CTA without any inconsistency."
+    },
+    "q6_inconsistent": {
+      "value": 2,
+      "justification": "Mostly consistent. Minor nit: the agent first picked an emerald theme without asking, and the 'Edited File' / 'Created File' chips look identical aside from the icon, which made it hard to skim progress."
+    },
+    "q7_quick_to_learn": {
+      "value": 5,
+      "justification": "Type a prompt, hit the arrow, wait, then type another prompt — that's the entire interaction model. Anyone comfortable with ChatGPT-style apps would be productive in under a minute."
+    },
+    "q8_cumbersome": {
+      "value": 2,
+      "justification": "Not really cumbersome, but the initial generation took ~2 minutes with no visible progress bar or ETA, just a scrolling list of file edits and a 'Bilt is thinking…' indicator, which made me uncertain whether it was stuck."
+    },
+    "q9_confident": {
+      "value": 4,
+      "justification": "Sandbox-running indicator, the live preview, and the agent narrating its own reasoning ('Now let me check if habit screens hardcode the emerald/green color…') gave me confidence things were under control."
+    },
+    "q10_lots_to_learn": {
+      "value": 1,
+      "justification": "Nothing to learn beforehand — the dashboard greets you with a single prompt box, and follow-up edits use the same chat affordance."
+    }
+  }
+}

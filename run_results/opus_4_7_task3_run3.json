@@ -1,0 +1,47 @@
+{
+  "outcome": "success",
+  "notes": "Generated the notes app from the dashboard prompt without issue, then asked the agent in plain English via chat to attach a Supabase backend. The agent surfaced an inline 'Enable' button and a clarifying multiple-choice question about auth scope, which felt natural for a non-developer. After provisioning, the preview hit a runtime error overlay ('supabaseKey is required') that was resolved within one chat follow-up. The Database panel confirms a managed Supabase connection with a public.notes table (6 columns), the preview renders cleanly, and tapping the + FAB opens the editor with text inputs that respond visibly.",
+  "time_on_task_seconds": 430,
+  "sus": {
+    "q1_use_frequently": {
+      "value": 4,
+      "justification": "The chat-driven flow felt productive; I'd happily use it again for quick prototypes, though I'd want shorter wait times."
+    },
+    "q2_unnecessarily_complex": {
+      "value": 2,
+      "justification": "Mostly straightforward — one prompt, one Enable click, one auth-scope choice, one bug-fix request. Not overly complex."
+    },
+    "q3_easy_to_use": {
+      "value": 4,
+      "justification": "Plain-English chat plus an inline Enable button and a Database tab made the steps obvious without diving into settings."
+    },
+    "q4_need_support": {
+      "value": 2,
+      "justification": "I never had to ask a developer for help; the agent handled the env-var bug itself once I pasted the error text."
+    },
+    "q5_well_integrated": {
+      "value": 4,
+      "justification": "Chat panel, preview, Database tab and the agent's Supabase provisioning felt like one product, not bolted-on parts."
+    },
+    "q6_inconsistent": {
+      "value": 2,
+      "justification": "Mostly consistent. Minor friction: the agent declared 'Done. Notes now live in Supabase' while the preview was still showing a runtime error overlay, which is contradictory."
+    },
+    "q7_quick_to_learn": {
+      "value": 4,
+      "justification": "A moderately technical user can pick this up in one sitting — the prompt box, chat, and Database tab are all self-explanatory."
+    },
+    "q8_cumbersome": {
+      "value": 2,
+      "justification": "Long waits during generation and Supabase provisioning (~3 min) felt slow, but actions themselves were not cumbersome."
+    },
+    "q9_confident": {
+      "value": 4,
+      "justification": "I felt confident throughout: I could see what file was changed, what step was active, and verify the table existed in the Database tab."
+    },
+    "q10_lots_to_learn": {
+      "value": 2,
+      "justification": "Almost nothing to learn upfront — type a prompt, click Enable, pick an option. Knowing what 'RLS' or 'auth scope' means helps but isn't required."
+    }
+  }
+}

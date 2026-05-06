@@ -1,0 +1,47 @@
+{
+  "outcome": "success",
+  "notes": "Submitted the habit-tracker prompt from the dashboard and waited through ~2 minutes of generation while a 4-step plan ran. The agent produced a working app with a teal/green theme, a Today screen with a progress card and three seeded habits, plus Habits and Stats tabs. Asking the chat to change the primary colour to deep purple updated the theme files and the preview refreshed with a purple progress card; tapping the circle next to 'Drink water' struck the habit through, filled the check, showed a '1 day streak', and moved the progress meter to '1 of 3 habits / 33%'. No runtime error overlay appeared at any point.",
+  "time_on_task_seconds": 235,
+  "sus": {
+    "q1_use_frequently": {
+      "value": 4,
+      "justification": "The flow from a single prompt to a runnable, themable mobile app is genuinely appealing for quick prototyping and I would come back to it."
+    },
+    "q2_unnecessarily_complex": {
+      "value": 2,
+      "justification": "The interface is mostly just a chat plus a phone preview, with sensible side options (Web/Native, Reload Preview, Restart Expo). Nothing felt gratuitously complicated."
+    },
+    "q3_easy_to_use": {
+      "value": 4,
+      "justification": "Type a prompt, press the arrow, watch the plan, then chat to refine. The mental model is obvious to anyone who has used a chatbot."
+    },
+    "q4_need_support": {
+      "value": 2,
+      "justification": "I completed the whole task without help. A non-technical user might be confused by terms like 'Expo', 'Lint pass', or filenames in chat, but they are not blocking."
+    },
+    "q5_well_integrated": {
+      "value": 4,
+      "justification": "Chat, plan checklist, file-change log, live preview, and the QR/web toggle all sit together coherently and update in sync as the agent works."
+    },
+    "q6_inconsistent": {
+      "value": 2,
+      "justification": "Behaviour was consistent throughout — same chat affordance, same preview frame, same status indicators. The only minor friction was that the preview kept showing the placeholder 'Welcome to Your App' for a long time before swapping in the real UI."
+    },
+    "q7_quick_to_learn": {
+      "value": 5,
+      "justification": "There is essentially one thing to learn: write a prompt, then keep chatting. Most people would be productive within seconds."
+    },
+    "q8_cumbersome": {
+      "value": 2,
+      "justification": "Generation took noticeably long (a couple of minutes) with no progress bar or ETA, just a 'Bilt is thinking…' label, which makes you unsure whether it is stuck. Otherwise interactions were smooth."
+    },
+    "q9_confident": {
+      "value": 4,
+      "justification": "Status indicators (sandbox running, plan check-offs, created/edited file chips, agent narration) gave me a clear sense that things were working, and the colour change took effect visibly."
+    },
+    "q10_lots_to_learn": {
+      "value": 1,
+      "justification": "I needed no prior knowledge beyond 'type what you want'. The QR/Expo path requires more setup but the web preview is one click."
+    }
+  }
+}

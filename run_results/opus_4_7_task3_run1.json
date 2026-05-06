@@ -1,0 +1,47 @@
+{
+  "outcome": "success",
+  "notes": "Generated a local-only PinNote app via the chat prompt, then asked in chat for a Supabase backend. The agent prompted to enable Supabase (one-click 'Enable' button), provisioned a managed Supabase instance, created a 'notes' table, refactored the store, and updated screens. After completion, a 'Bundling failed' overlay appeared due to a broken @supabase/realtime-js phoenix import; a follow-up chat message asking the agent to fix it pinned @supabase/supabase-js@2.74.0 and corrected an env var name mismatch. After Restart Expo, the preview rendered the Notes screen, the Database tab showed the 'notes' table, and creating a note ('My first note — Hello from Supabase!') saved successfully and appeared in the list.",
+  "time_on_task_seconds": 1680,
+  "sus": {
+    "q1_use_frequently": {
+      "value": 4,
+      "justification": "The flow from prompt to working full-stack app, including managed Supabase, was impressive and would be useful for prototyping. Some rough edges keep it short of a 5."
+    },
+    "q2_unnecessarily_complex": {
+      "value": 2,
+      "justification": "Most of the complexity was hidden behind chat and a single Enable button; the database panel cleanly exposed Connection/Auth/Users/Tables. A few moments (long 'Bilt is thinking' silences, manual Restart Expo, version-pinning details surfaced in chat) felt more complex than necessary."
+    },
+    "q3_easy_to_use": {
+      "value": 4,
+      "justification": "Asking in plain English worked, the Enable button for Supabase was obvious, and the Database tab made the backend tangible. Mostly easy with one bumpy debugging detour."
+    },
+    "q4_need_support": {
+      "value": 2,
+      "justification": "A novice could mostly drive this through chat. Reading the bundler error and knowing to ask the agent to fix it (and then click Reload Preview / Restart Expo) leans slightly technical, but the in-product 'Fix bundle error with AI' button mitigates that."
+    },
+    "q5_well_integrated": {
+      "value": 4,
+      "justification": "Chat, plan checklist, file-edit cards, preview, sandbox controls, and Database panel all fit together coherently. The Database tab populating immediately after the chat-driven setup was a strong integration moment."
+    },
+    "q6_inconsistent": {
+      "value": 2,
+      "justification": "Behavior was generally consistent. The main inconsistency was the 'thinking' indicator stalling silently for minutes with no visible progress, then suddenly jumping from 1/6 to 5/6 — pacing/feedback didn't match the actual progress."
+    },
+    "q7_quick_to_learn": {
+      "value": 4,
+      "justification": "Layout (left chat, right preview, top tabs for Preview/Database) is intuitive. Most users would figure out generate-then-iterate quickly; Reload Preview vs Restart Expo is the only mildly opaque choice."
+    },
+    "q8_cumbersome": {
+      "value": 2,
+      "justification": "Long generation waits (multiple multi-minute stalls without visible progress) and having to deal with a bundling error mid-flow made parts feel cumbersome, but the recovery path was smooth."
+    },
+    "q9_confident": {
+      "value": 4,
+      "justification": "I felt confident the agent understood the request and was making real changes (file cards, plan steps, DB table appearing). The bundler error briefly shook confidence, but the agent diagnosed and fixed it clearly."
+    },
+    "q10_lots_to_learn": {
+      "value": 2,
+      "justification": "Almost no upfront learning needed — type a prompt, press send, click Enable. Knowing what 'Restart Expo' means or reading a Metro bundler error is a small extra concept, not a big curve."
+    }
+  }
+}
